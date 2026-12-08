@@ -1,0 +1,1084 @@
+{
+  "header": {
+    "context": {
+      "id": "E-01",
+      "text": "Selbstlerneinheit · Digitale Zusammenarbeit"
+    },
+    "title": {
+      "id": "E-02",
+      "text": "Das Master-Doc"
+    },
+    "duration": {
+      "id": "E-03",
+      "text": "ca. 35 Minuten · plus 5 Minuten optionale Vertiefung"
+    },
+    "objectivesIntro": {
+      "id": "E-04",
+      "text": "In dieser Einheit erfährst du:"
+    },
+    "objectives": [
+      {
+        "id": "E-04",
+        "text": "warum Einladung per Mail und Protokoll als PDF an Grenzen stoßen"
+      },
+      {
+        "id": "E-04",
+        "text": "wie ein Master-Doc aufgebaut ist"
+      },
+      {
+        "id": "E-04",
+        "text": "wie ihr Agenda und Protokoll gemeinsam und live führt"
+      },
+      {
+        "id": "E-04",
+        "text": "was ins Master-Doc gehört – und was besser verlinkt wird"
+      }
+    ],
+    "privacy": {
+      "id": "E-05",
+      "text": "Diese Seite speichert nichts. Deine Notizen bleiben nur, solange das Fenster geöffnet ist."
+    }
+  },
+  "modules": [
+    {
+      "id": "M1",
+      "anchor": "m1",
+      "typeKey": "lesen",
+      "title": {
+        "id": "E-06",
+        "text": "Das Master-Doc auf einen Blick"
+      },
+      "shortTitle": {
+        "id": "E-06",
+        "text": "Auf einen Blick"
+      },
+      "source": {
+        "from": 1,
+        "to": 31
+      },
+      "objectives": [
+        "LZ-1"
+      ],
+      "conceptIds": [
+        "Z-1"
+      ],
+      "bridge": {
+        "id": "E-07",
+        "text": "Los geht's mit einem Überblick: Was ist ein Master-Doc – und für wen ist es gedacht?"
+      },
+      "optional": false,
+      "form": "text",
+      "variant": "profile",
+      "titleLine": 1,
+      "summary": {
+        "headingLine": 2,
+        "lines": [
+          3
+        ]
+      },
+      "reach": {
+        "headingLine": 4,
+        "lines": [
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "scales": [
+        {
+          "headingLine": 9,
+          "valueLine": 10,
+          "from": 3,
+          "to": 5,
+          "max": 10
+        },
+        {
+          "headingLine": 11,
+          "valueLine": 12,
+          "from": 4,
+          "to": 7,
+          "max": 10
+        }
+      ],
+      "keywords": {
+        "headingLine": 13,
+        "line": 14
+      },
+      "more": {
+        "label": {
+          "id": "E-08",
+          "text": "Weitere Angaben aus dem Original"
+        },
+        "note": {
+          "id": "E-08",
+          "text": "Die mit ⇒ markierten Verweise beziehen sich auf weitere Prinzipien und Praktiken. Sie sind nicht Teil dieser Einheit."
+        },
+        "blocks": [
+          {
+            "kind": "heading",
+            "line": 15
+          },
+          {
+            "kind": "paragraph",
+            "line": 16
+          },
+          {
+            "kind": "list",
+            "lines": [
+              17
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "line": 19
+          },
+          {
+            "kind": "list",
+            "lines": [
+              20,
+              21,
+              22,
+              23,
+              24
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "line": 25
+          },
+          {
+            "kind": "heading",
+            "line": 26
+          },
+          {
+            "kind": "verse",
+            "lines": [
+              27,
+              28,
+              29,
+              30,
+              31
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "M2",
+      "anchor": "m2",
+      "typeKey": "video",
+      "title": {
+        "id": "E-06",
+        "text": "Warum überhaupt? Besprechungen bisher"
+      },
+      "shortTitle": {
+        "id": "E-06",
+        "text": "Warum überhaupt?"
+      },
+      "source": {
+        "from": 33,
+        "to": 42
+      },
+      "objectives": [
+        "LZ-2"
+      ],
+      "conceptIds": [
+        "Z-1",
+        "Z-3"
+      ],
+      "bridge": {
+        "id": "E-09",
+        "text": "Bevor es um die Lösung geht, ein Blick auf das Problem. Achte beim Ansehen darauf: Welche der beschriebenen Nachteile kennst du aus eigenen Besprechungen?"
+      },
+      "optional": false,
+      "form": "video",
+      "media": {
+        "id": "MED-01",
+        "status": "placeholder",
+        "src": null,
+        "poster": null,
+        "captions": null
+      },
+      "placeholderText": {
+        "id": "E-10",
+        "text": "Video in Planung – das vollständige Transkript steht darunter."
+      },
+      "transcript": [
+        {
+          "kind": "heading",
+          "line": 33
+        },
+        {
+          "kind": "paragraph",
+          "line": 34
+        },
+        {
+          "kind": "heading",
+          "line": 35
+        },
+        {
+          "kind": "paragraph",
+          "line": 36
+        },
+        {
+          "kind": "paragraph",
+          "line": 37
+        },
+        {
+          "kind": "paragraph",
+          "line": 38
+        },
+        {
+          "kind": "list",
+          "lines": [
+            39,
+            40,
+            41,
+            42
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M3",
+      "anchor": "m3",
+      "typeKey": "lesen",
+      "title": {
+        "id": "E-06",
+        "text": "Die Lösung: ein Doc für alles – und nichts anderes"
+      },
+      "shortTitle": {
+        "id": "E-06",
+        "text": "Die Lösung"
+      },
+      "source": {
+        "from": 43,
+        "to": 49
+      },
+      "objectives": [
+        "LZ-1"
+      ],
+      "conceptIds": [
+        "Z-1"
+      ],
+      "bridge": {
+        "id": "E-13",
+        "text": "Die Antwort auf diese Nachteile ist ein einziges gemeinsames Dokument. Was es leisten soll – und was ausdrücklich nicht –, liest du hier."
+      },
+      "optional": false,
+      "form": "text",
+      "variant": "blocks",
+      "blocks": [
+        {
+          "kind": "heading",
+          "line": 43
+        },
+        {
+          "kind": "paragraph",
+          "line": 44
+        },
+        {
+          "kind": "cards",
+          "lines": [
+            45,
+            46,
+            47,
+            48
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "line": 49
+        }
+      ]
+    },
+    {
+      "id": "M4",
+      "anchor": "m4",
+      "typeKey": "entdecken",
+      "title": {
+        "id": "E-06",
+        "text": "So ist ein Master-Doc aufgebaut"
+      },
+      "shortTitle": {
+        "id": "E-06",
+        "text": "Aufbau"
+      },
+      "source": {
+        "from": 50,
+        "to": 57
+      },
+      "objectives": [
+        "LZ-3"
+      ],
+      "conceptIds": [
+        "Z-1",
+        "Z-2"
+      ],
+      "bridge": {
+        "id": "E-14",
+        "text": "Wie sieht so ein Doc konkret aus? Geh es Station für Station von oben nach unten durch."
+      },
+      "optional": false,
+      "form": "interactive-graphic",
+      "hint": {
+        "id": "E-15",
+        "text": "Klicke auf ‚Weiter‘ oder direkt auf einen Bereich im Doc. Mit der Tastatur: Pfeiltasten, wenn die Grafik ausgewählt ist. ‚Zurück zum Anfang‘ springt zur ersten Station."
+      },
+      "alt": {
+        "id": "E-18",
+        "text": "Schema eines Master-Docs: oben Menü, Vereinbarungen, Themen-Parkhaus, nächster Termin und Kopiervorlage; darunter Abschnitte pro Termin, der neueste oben."
+      },
+      "dateLabel": {
+        "id": "E-17",
+        "text": "TT.MM.JJJJ"
+      },
+      "stations": [
+        {
+          "area": "page",
+          "title": {
+            "id": "E-16",
+            "text": "Vorspann und Hauptteil"
+          },
+          "label": {
+            "id": "E-17",
+            "text": "Master-Doc"
+          },
+          "line": 50
+        },
+        {
+          "area": "menu",
+          "title": {
+            "id": "E-16",
+            "text": "Menü mit Links"
+          },
+          "label": {
+            "id": "E-17",
+            "text": "Menü"
+          },
+          "line": 51
+        },
+        {
+          "area": "agreements",
+          "title": {
+            "id": "E-16",
+            "text": "Vereinbarungen"
+          },
+          "label": {
+            "id": "E-17",
+            "text": "Vereinbarungen"
+          },
+          "line": 52
+        },
+        {
+          "area": "parking",
+          "title": {
+            "id": "E-16",
+            "text": "„Next“ / Themen-Parkhaus"
+          },
+          "label": {
+            "id": "E-17",
+            "text": "Next / Themen-Parkhaus"
+          },
+          "line": 53
+        },
+        {
+          "area": "next",
+          "title": {
+            "id": "E-16",
+            "text": "Nächster Termin"
+          },
+          "label": {
+            "id": "E-17",
+            "text": "Nächster Termin"
+          },
+          "line": 54
+        },
+        {
+          "area": "template",
+          "title": {
+            "id": "E-16",
+            "text": "Kopiervorlage"
+          },
+          "label": {
+            "id": "E-17",
+            "text": "Kopiervorlage"
+          },
+          "line": 55
+        },
+        {
+          "area": "sessions",
+          "title": {
+            "id": "E-16",
+            "text": "Ein Abschnitt pro Termin"
+          },
+          "label": {
+            "id": "E-17",
+            "text": "Termine, neuester oben"
+          },
+          "line": 56
+        },
+        {
+          "area": "cursors",
+          "title": {
+            "id": "E-16",
+            "text": "Alle schreiben mit"
+          },
+          "label": {
+            "id": "E-17",
+            "text": "Alle schreiben mit"
+          },
+          "line": 57
+        }
+      ]
+    },
+    {
+      "id": "M5",
+      "anchor": "m5",
+      "typeKey": "ausprobieren",
+      "title": {
+        "id": "E-06",
+        "text": "Tipps & Fallstricke: Was tun, wenn …?"
+      },
+      "shortTitle": {
+        "id": "E-06",
+        "text": "Was tun, wenn …?"
+      },
+      "source": {
+        "from": 58,
+        "to": 78
+      },
+      "objectives": [
+        "LZ-4"
+      ],
+      "conceptIds": [
+        "Z-2",
+        "Z-1"
+      ],
+      "bridge": {
+        "id": "E-19",
+        "text": "Jetzt wird's praktisch. Auf jeder Karte steht eine typische Situation. Überlege zuerst, wie du sie im Master-Doc lösen würdest – dann dreh die Karte um."
+      },
+      "optional": false,
+      "form": "flipcards",
+      "hint": {
+        "id": "E-20",
+        "text": "‚Umdrehen‘ zeigt die Antwort aus dem Master-Doc und wieder zurück. Mit den Pfeilen blätterst du weiter."
+      },
+      "headingLine": 58,
+      "cards": [
+        {
+          "front": {
+            "id": "E-21.1",
+            "text": "Eure Besprechung findet in einem Präsenzraum statt, und nicht alle haben einen eigenen Rechner dabei. Was bedeutet das für die Arbeit im Master-Doc?"
+          },
+          "section": {
+            "headingLine": 59,
+            "first": true
+          },
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "line": 60
+            }
+          ]
+        },
+        {
+          "front": {
+            "id": "E-21.2",
+            "text": "Mitten in der Besprechung fällt jemandem ein zusätzlicher Punkt ein – und ein anderer Punkt kann heute nicht mehr besprochen werden. Wie bildet ihr beides im Doc ab?"
+          },
+          "section": {
+            "headingLine": 61,
+            "first": true
+          },
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "line": 62
+            },
+            {
+              "kind": "paragraph",
+              "line": 63
+            }
+          ]
+        },
+        {
+          "front": {
+            "id": "E-21.3",
+            "text": "Eure Runde trifft sich regelmäßig, und für einen Tagesordnungspunkt braucht es ein weiteres Dokument. Wie bereitet ihr das im Master-Doc vor?"
+          },
+          "section": {
+            "headingLine": 61,
+            "first": false
+          },
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "line": 64
+            }
+          ]
+        },
+        {
+          "front": {
+            "id": "E-21.4",
+            "text": "Die Besprechung läuft. Wo und wie entsteht jetzt das Protokoll?"
+          },
+          "section": {
+            "headingLine": 65,
+            "first": true
+          },
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "line": 66
+            }
+          ]
+        },
+        {
+          "front": {
+            "id": "E-21.5",
+            "text": "Jemand hat eine Frage auf die Agenda geschrieben – und eine Kollegin kann sie schon vor dem Termin beantworten. Was passiert mit dem Eintrag?"
+          },
+          "section": {
+            "headingLine": 65,
+            "first": false
+          },
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "line": 67
+            },
+            {
+              "kind": "list",
+              "lines": [
+                68,
+                69,
+                70
+              ]
+            }
+          ]
+        },
+        {
+          "front": {
+            "id": "E-21.6",
+            "text": "Wer schreibt das Protokoll – und wie ausführlich muss es sein?"
+          },
+          "section": {
+            "headingLine": 65,
+            "first": false
+          },
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "line": 71
+            }
+          ]
+        },
+        {
+          "front": {
+            "id": "E-21.7",
+            "text": "Das Projekt ist komplex, und rund um das Doc bleibt manches liegen. Welche Rolle kann helfen – und was ist ihre Aufgabe?"
+          },
+          "section": {
+            "headingLine": 65,
+            "first": false
+          },
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "line": 72
+            }
+          ]
+        },
+        {
+          "front": {
+            "id": "E-21.8",
+            "text": "In der Besprechung entsteht eine To-do-Liste, die ohnehin in einem Aufgaben-Tool weiterbearbeitet wird. Wohin gehört sie?"
+          },
+          "section": {
+            "headingLine": 65,
+            "first": false
+          },
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "line": 73
+            }
+          ]
+        },
+        {
+          "front": {
+            "id": "E-21.9",
+            "text": "Es gibt mehrere Informationen, die alle nur zur Kenntnis nehmen sollen. Rundmail an alle – oder Master-Doc?"
+          },
+          "section": {
+            "headingLine": 74,
+            "first": true
+          },
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "line": 75
+            }
+          ]
+        },
+        {
+          "front": {
+            "id": "E-21.10",
+            "text": "Die Besprechung ist vorbei. Im Doc stehen noch erledigte Vorbereitungsnotizen und offene Kommentare. Was tut ihr damit?"
+          },
+          "section": {
+            "headingLine": 76,
+            "first": true
+          },
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "line": 77
+            },
+            {
+              "kind": "paragraph",
+              "line": 78
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M6",
+      "anchor": "m6",
+      "typeKey": "vertiefung",
+      "title": {
+        "id": "E-06",
+        "text": "Vertiefung (optional): Ergänzungen & Variationen"
+      },
+      "shortTitle": {
+        "id": "E-06",
+        "text": "Vertiefung"
+      },
+      "source": {
+        "from": 79,
+        "to": 98
+      },
+      "objectives": [
+        "LZ-5"
+      ],
+      "conceptIds": [
+        "Z-2",
+        "Z-4"
+      ],
+      "bridge": {
+        "id": "E-22",
+        "text": "Optional: Wenn du tiefer einsteigen willst, findest du hier Ergänzungen und Varianten. Du kannst diesen Abschnitt auch überspringen."
+      },
+      "optional": true,
+      "form": "text",
+      "variant": "accordion",
+      "headingLine": 79,
+      "items": [
+        {
+          "titleLine": 80,
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "line": 81
+            },
+            {
+              "kind": "list",
+              "lines": [
+                82,
+                83
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "line": 84
+            }
+          ]
+        },
+        {
+          "titleLine": 85,
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "line": 86
+            }
+          ]
+        },
+        {
+          "titleLine": 87,
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "line": 88
+            },
+            {
+              "kind": "paragraph",
+              "line": 89
+            },
+            {
+              "kind": "figure",
+              "line": 91,
+              "placeholder": {
+                "id": "E-23",
+                "text": "Abbildung liegt nicht vor."
+              }
+            }
+          ]
+        },
+        {
+          "titleLine": 92,
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "line": 93
+            },
+            {
+              "kind": "paragraph",
+              "line": 94
+            }
+          ]
+        },
+        {
+          "titleLine": 95,
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "line": 96
+            }
+          ]
+        },
+        {
+          "titleLine": 97,
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "line": 98
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M7",
+      "anchor": "m7",
+      "typeKey": "reflexion",
+      "title": {
+        "id": "E-06",
+        "text": "Vorteile – und was sie für deine Runde bedeuten"
+      },
+      "shortTitle": {
+        "id": "E-06",
+        "text": "Deine Runde"
+      },
+      "source": {
+        "from": 99,
+        "to": 106
+      },
+      "objectives": [
+        "LZ-6"
+      ],
+      "conceptIds": [
+        "Z-3",
+        "Z-0"
+      ],
+      "bridge": {
+        "id": "E-24",
+        "text": "Zum Schluss geht es um dich und deine Besprechungsrunden. Lies die Vorteile und halte deine Gedanken fest."
+      },
+      "optional": false,
+      "form": "reflection",
+      "blocks": [
+        {
+          "kind": "heading",
+          "line": 99
+        },
+        {
+          "kind": "paragraph",
+          "line": 100
+        },
+        {
+          "kind": "list",
+          "lines": [
+            101,
+            102,
+            103,
+            104,
+            105,
+            106
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "prompt": {
+            "id": "E-25",
+            "text": "Denk an eine Besprechungsrunde, an der du beteiligt bist: Welche zwei dieser Vorteile wären dort am wichtigsten – und warum?"
+          }
+        },
+        {
+          "prompt": {
+            "id": "E-25",
+            "text": "Wie werden Agenda und Protokoll in dieser Runde bisher organisiert? Welcher der Nachteile aus Abschnitt 2 trifft am ehesten zu?"
+          },
+          "link": {
+            "label": "Abschnitt 2",
+            "anchor": "m2"
+          }
+        },
+        {
+          "prompt": {
+            "id": "E-25",
+            "text": "Was wäre ein erster kleiner Schritt, um ein Master-Doc gemeinsam auszuprobieren – und mit wem sprichst du darüber?"
+          }
+        }
+      ],
+      "privacy": {
+        "id": "E-26",
+        "text": "Deine Notizen werden nicht gespeichert und nirgendwohin gesendet. Beim Neuladen der Seite sind sie weg. Wenn du sie behalten möchtest, kopiere sie oder speichere sie als Textdatei."
+      }
+    }
+  ],
+  "closing": {
+    "text": {
+      "id": "E-28",
+      "text": "Geschafft! Nimm deine Notizen gern mit in die nächste Besprechung mit deinem Team – vielleicht probiert ihr das Master-Doc gemeinsam aus."
+    }
+  },
+  "ui": {
+    "skipLink": {
+      "id": "E-30",
+      "text": "Zum Inhalt springen"
+    },
+    "navLabel": {
+      "id": "E-30",
+      "text": "Abschnitte dieser Einheit"
+    },
+    "navToggleShow": {
+      "id": "E-30",
+      "text": "Abschnitte anzeigen"
+    },
+    "navToggleHide": {
+      "id": "E-30",
+      "text": "Abschnitte ausblenden"
+    },
+    "youAreHere": {
+      "id": "E-30",
+      "text": "Du bist hier"
+    },
+    "seen": {
+      "id": "E-30",
+      "text": "gesehen"
+    },
+    "type.lesen": {
+      "id": "E-30",
+      "text": "Lesen"
+    },
+    "type.video": {
+      "id": "E-30",
+      "text": "Video"
+    },
+    "type.entdecken": {
+      "id": "E-30",
+      "text": "Entdecken"
+    },
+    "type.ausprobieren": {
+      "id": "E-30",
+      "text": "Ausprobieren"
+    },
+    "type.vertiefung": {
+      "id": "E-30",
+      "text": "Vertiefung"
+    },
+    "type.reflexion": {
+      "id": "E-30",
+      "text": "Reflexion"
+    },
+    "sectionOf": {
+      "id": "E-30",
+      "text": "Abschnitt {n} von {total}"
+    },
+    "optional": {
+      "id": "E-30",
+      "text": "optional"
+    },
+    "nextSection": {
+      "id": "E-30",
+      "text": "Weiter zum nächsten Abschnitt"
+    },
+    "toClosing": {
+      "id": "E-30",
+      "text": "Weiter zum Abschluss"
+    },
+    "toTop": {
+      "id": "E-30",
+      "text": "Nach oben"
+    },
+    "sourceLine": {
+      "id": "E-30",
+      "text": "Quelle: Master-Doc, Z. {from}–{to}"
+    },
+    "videoStatusPlaceholder": {
+      "id": "E-30",
+      "text": "Video: in Planung"
+    },
+    "placeholderBadge": {
+      "id": "E-30",
+      "text": "Platzhalter"
+    },
+    "transcriptHeading": {
+      "id": "E-30",
+      "text": "Transkript"
+    },
+    "transcriptShow": {
+      "id": "E-30",
+      "text": "Transkript anzeigen"
+    },
+    "transcriptHide": {
+      "id": "E-30",
+      "text": "Transkript ausblenden"
+    },
+    "stationCounter": {
+      "id": "E-30",
+      "text": "Station {n} von {total}"
+    },
+    "prev": {
+      "id": "E-30",
+      "text": "Zurück"
+    },
+    "next": {
+      "id": "E-30",
+      "text": "Weiter"
+    },
+    "nextWithTitle": {
+      "id": "E-30",
+      "text": "Weiter: {title}"
+    },
+    "backToStart": {
+      "id": "E-30",
+      "text": "Zurück zum Anfang"
+    },
+    "listView": {
+      "id": "E-30",
+      "text": "Alle Stationen als Liste"
+    },
+    "graphicView": {
+      "id": "E-30",
+      "text": "Als Grafik anzeigen"
+    },
+    "cardCounter": {
+      "id": "E-30",
+      "text": "Karte {n} von {total}"
+    },
+    "flip": {
+      "id": "E-30",
+      "text": "Umdrehen"
+    },
+    "repeat": {
+      "id": "E-30",
+      "text": "Wiederholen"
+    },
+    "linearShow": {
+      "id": "E-30",
+      "text": "Alle Antworten als Text anzeigen"
+    },
+    "linearHide": {
+      "id": "E-30",
+      "text": "Als Karten anzeigen"
+    },
+    "situation": {
+      "id": "E-30",
+      "text": "Situation"
+    },
+    "answer": {
+      "id": "E-30",
+      "text": "Antwort aus dem Master-Doc"
+    },
+    "continuation": {
+      "id": "E-30",
+      "text": "Abschnitt „{name}“ (Fortsetzung)"
+    },
+    "expandAll": {
+      "id": "E-30",
+      "text": "Alle öffnen"
+    },
+    "collapseAll": {
+      "id": "E-30",
+      "text": "Alle schließen"
+    },
+    "figureMissing": {
+      "id": "E-30",
+      "text": "Abbildung 021"
+    },
+    "errorModule": {
+      "id": "E-30",
+      "text": "Dieser Abschnitt kann gerade nicht angezeigt werden. Der Rest der Seite funktioniert weiter."
+    },
+    "emptyModule": {
+      "id": "E-30",
+      "text": "Für diesen Abschnitt liegen keine Inhalte vor."
+    },
+    "reflectionHeading": {
+      "id": "E-27",
+      "text": "Deine Notizen"
+    },
+    "copy": {
+      "id": "E-27",
+      "text": "Notizen kopieren"
+    },
+    "save": {
+      "id": "E-27",
+      "text": "Als Textdatei speichern"
+    },
+    "clear": {
+      "id": "E-27",
+      "text": "Notizen leeren"
+    },
+    "copied": {
+      "id": "E-27",
+      "text": "In die Zwischenablage kopiert"
+    },
+    "copyFailed": {
+      "id": "E-27",
+      "text": "Kopieren ist hier nicht möglich. Markiere den Text und kopiere ihn selbst."
+    },
+    "saved": {
+      "id": "E-27",
+      "text": "Textdatei erstellt"
+    },
+    "nothingYet": {
+      "id": "E-27",
+      "text": "Noch keine Notizen vorhanden."
+    },
+    "clearConfirm": {
+      "id": "E-27",
+      "text": "Alle Notizen löschen?"
+    },
+    "confirmYes": {
+      "id": "E-27",
+      "text": "Ja, löschen"
+    },
+    "confirmNo": {
+      "id": "E-27",
+      "text": "Abbrechen"
+    },
+    "cleared": {
+      "id": "E-27",
+      "text": "Notizen gelöscht"
+    },
+    "fileHeader": {
+      "id": "E-27",
+      "text": "Meine Notizen – Das Master-Doc"
+    },
+    "fileName": {
+      "id": "E-27",
+      "text": "meine-notizen-master-doc.txt"
+    },
+    "emptyAnswer": {
+      "id": "E-27",
+      "text": "(keine Notiz)"
+    }
+  }
+}
